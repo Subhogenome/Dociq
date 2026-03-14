@@ -1,0 +1,21 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# App data — never commit these
+documents/
+text_cache/
+taxonomy.json
+chat_history.json
+version_history.json
+review_queue.json
+processed.json
+*.lock
+*.tmp
